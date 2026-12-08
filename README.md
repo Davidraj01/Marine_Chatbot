@@ -22,10 +22,10 @@ Open `.env` and replace `your_groq_api_key_here` with a new key from <https://co
 Run the app:
 
 ```powershell
-python -m uvicorn main:app --reload
+python -m uvicorn main:app --reload --host 127.0.0.1 --port 8001
 ```
 
-Open <http://127.0.0.1:8000>. API health check: <http://127.0.0.1:8000/api/health>. Interactive API docs: <http://127.0.0.1:8000/docs>.
+Open <http://127.0.0.1:8001>. API health check: <http://127.0.0.1:8001/api/health>. Interactive API docs: <http://127.0.0.1:8001/docs>.
 
 ## 2. Website integration
 
