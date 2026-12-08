@@ -15,7 +15,7 @@ from pydantic import BaseModel, Field
 ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / ".env")
 
-APP_NAME = os.getenv("BOT_NAME", "Marine Biodiversity Assistant")
+APP_NAME = os.getenv("BOT_NAME", "Dolly")
 COMPANY_NAME = os.getenv("COMPANY_NAME", "Marine Biodiversity Conservation Trust")
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 
